@@ -37,10 +37,10 @@ PRODUCTS = [
         "link": "https://store.mileyofficial.com/en-eu/products/bass-persuades-neon-coral-vinyl-store-exclusive"
     },
     {
-        "id": "miley_bass_ruby",
-        "name": "Bass Persuades Ruby",
-        "url": "https://store.mileyofficial.com/en-eu/products/bass-persuades-ruby-vinyl-store-exclusive.js",
-        "link": "https://store.mileyofficial.com/en-eu/products/bass-persuades-ruby-vinyl-store-exclusive"
+        "id": "madonna_zine",
+        "name": "Madonna Club Confessions Zine",
+        "url": "https://shopeu.madonna.com/products/club-confessions-zine.js",
+        "link": "https://shopeu.madonna.com/products/club-confessions-zine"
     },
     {
         "id": "danceteria",
